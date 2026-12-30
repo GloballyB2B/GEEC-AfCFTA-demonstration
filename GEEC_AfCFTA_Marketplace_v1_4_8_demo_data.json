@@ -1,0 +1,547 @@
+{
+  "version": "1.4.8",
+  "listings": [
+    {
+      "id": "catalog01",
+      "name": "Shelled Cashew Nuts",
+      "hs": "080132",
+      "country": "Nigeria",
+      "origin": "Nigeria",
+      "seller": "Naija Cashew Export Demo Ltd.",
+      "qty": "25",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative shelled cashew listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "5 MT",
+      "pack": "25 kg bags",
+      "targetMarkets": [
+        "Ghana",
+        "Côte d’Ivoire"
+      ],
+      "unavailable": false
+    },
+    {
+      "id": "catalog02",
+      "name": "Sesame Seeds",
+      "hs": "120740",
+      "country": "Nigeria",
+      "origin": "Nigeria",
+      "seller": "Northern Sesame Demo Ltd.",
+      "qty": "18",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative sesame seed listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "50 kg bags",
+      "targetMarkets": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "catalog03",
+      "name": "Ginger, neither crushed nor ground",
+      "hs": "091011",
+      "country": "Nigeria",
+      "origin": "Nigeria",
+      "seller": "Nigeria Ginger Trade Demo Ltd.",
+      "qty": "12",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative dried ginger listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "25 kg bags",
+      "targetMarkets": [
+        "Ghana",
+        "Kenya",
+        "Côte d’Ivoire",
+        "South Africa"
+      ]
+    },
+    {
+      "id": "catalog04",
+      "name": "Cocoa Butter",
+      "hs": "180400",
+      "country": "Nigeria",
+      "origin": "Nigeria",
+      "seller": "Nigeria Cocoa Ingredients Demo Ltd.",
+      "qty": "20",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative cocoa butter listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "25 kg cartons",
+      "targetMarkets": [
+        "Ghana",
+        "Côte d’Ivoire"
+      ]
+    },
+    {
+      "id": "catalog05",
+      "name": "Fresh Oranges",
+      "hs": "080510",
+      "country": "Nigeria",
+      "origin": "Nigeria",
+      "seller": "Nigeria Citrus Export Demo Ltd.",
+      "qty": "25",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative fresh orange listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "5 MT",
+      "pack": "15 kg cartons",
+      "targetMarkets": [
+        "South Africa"
+      ]
+    },
+    {
+      "id": "catalog06",
+      "name": "Shelled Cashew Nuts",
+      "hs": "080132",
+      "country": "Ghana",
+      "origin": "Ghana",
+      "seller": "Ghana Cashew Export Demo Ltd.",
+      "qty": "16",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative shelled cashew listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "25 kg bags",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog07",
+      "name": "Cocoa Butter",
+      "hs": "180400",
+      "country": "Ghana",
+      "origin": "Ghana",
+      "seller": "Ghana Cocoa Value Demo Ltd.",
+      "qty": "8",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative cocoa butter listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "25 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog08",
+      "name": "Fresh Pineapples",
+      "hs": "080430",
+      "country": "Ghana",
+      "origin": "Ghana",
+      "seller": "Gold Coast Pineapple Demo Ltd.",
+      "qty": "14",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative pineapple listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "10 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog09",
+      "name": "Cocoa Beans",
+      "hs": "180100",
+      "country": "Ghana",
+      "origin": "Ghana",
+      "seller": "Ghana Cocoa Beans Demo Ltd.",
+      "qty": "30",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative cocoa bean listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "5 MT",
+      "pack": "Jute bags",
+      "targetMarkets": [
+        "Nigeria",
+        "Côte d’Ivoire"
+      ]
+    },
+    {
+      "id": "catalog10",
+      "name": "Unroasted Coffee",
+      "hs": "090111",
+      "country": "Kenya",
+      "origin": "Kenya",
+      "seller": "Kenya Highlands Coffee Demo Ltd.",
+      "qty": "12",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative unroasted coffee listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "60 kg bags",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog11",
+      "name": "Black Tea, Bulk",
+      "hs": "090240",
+      "country": "Kenya",
+      "origin": "Kenya",
+      "seller": "Kenya Tea Export Demo Ltd.",
+      "qty": "20",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative black tea listing in bulk packings exceeding 3 kg. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "Tea chests / bulk packs",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog12",
+      "name": "Fresh Avocados",
+      "hs": "080440",
+      "country": "Kenya",
+      "origin": "Kenya",
+      "seller": "Rift Valley Avocado Demo Ltd.",
+      "qty": "15",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative fresh avocado listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "4 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog13",
+      "name": "Fresh Cut Roses",
+      "hs": "060311",
+      "country": "Kenya",
+      "origin": "Kenya",
+      "seller": "Kenya Floriculture Demo Ltd.",
+      "qty": "50000",
+      "unit": "Pieces",
+      "price": "Price on request",
+      "desc": "Illustrative fresh cut rose listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "5000 pieces",
+      "pack": "Export cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog14",
+      "name": "Sesame Seeds",
+      "hs": "120740",
+      "country": "Kenya",
+      "origin": "Kenya",
+      "seller": "Kenya Sesame Trade Demo Ltd.",
+      "qty": "10",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative sesame seed listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "50 kg bags",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog15",
+      "name": "Unroasted Coffee",
+      "hs": "090111",
+      "country": "Uganda",
+      "origin": "Uganda",
+      "seller": "Pearl Coffee Export Demo Ltd.",
+      "qty": "18",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative unroasted coffee listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "60 kg bags",
+      "targetMarkets": [
+        "Côte d’Ivoire"
+      ]
+    },
+    {
+      "id": "catalog16",
+      "name": "Cocoa Beans",
+      "hs": "180100",
+      "country": "Uganda",
+      "origin": "Uganda",
+      "seller": "Uganda Cocoa Produce Demo Ltd.",
+      "qty": "9",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative cocoa bean listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "Jute bags",
+      "targetMarkets": [
+        "Côte d’Ivoire"
+      ]
+    },
+    {
+      "id": "catalog17",
+      "name": "Sesame Seeds",
+      "hs": "120740",
+      "country": "Uganda",
+      "origin": "Uganda",
+      "seller": "Uganda Sesame Demo Ltd.",
+      "qty": "7",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative sesame seed listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "50 kg bags",
+      "targetMarkets": [
+        "Côte d’Ivoire"
+      ]
+    },
+    {
+      "id": "catalog18",
+      "name": "Dried Mung Beans",
+      "hs": "071331",
+      "country": "Uganda",
+      "origin": "Uganda",
+      "seller": "Uganda Pulses Demo Ltd.",
+      "qty": "11",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative dried mung bean listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "25 kg bags",
+      "targetMarkets": [
+        "Kenya",
+        "Côte d’Ivoire"
+      ]
+    },
+    {
+      "id": "catalog19",
+      "name": "Cocoa Butter",
+      "hs": "180400",
+      "country": "Côte d’Ivoire",
+      "origin": "Côte d’Ivoire",
+      "seller": "Ivoire Cocoa Butter Demo Ltd.",
+      "qty": "14",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative cocoa butter listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "25 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog20",
+      "name": "Shelled Cashew Nuts",
+      "hs": "080132",
+      "country": "Côte d’Ivoire",
+      "origin": "Côte d’Ivoire",
+      "seller": "Ivoire Cashew Export Demo Ltd.",
+      "qty": "24",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative shelled cashew listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "3 MT",
+      "pack": "25 kg bags",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog21",
+      "name": "Unroasted Coffee",
+      "hs": "090111",
+      "country": "Côte d’Ivoire",
+      "origin": "Côte d’Ivoire",
+      "seller": "Ivoire Coffee Trade Demo Ltd.",
+      "qty": "8",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative unroasted coffee listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "60 kg bags",
+      "targetMarkets": [
+        "Uganda"
+      ]
+    },
+    {
+      "id": "catalog22",
+      "name": "Fresh Bananas",
+      "hs": "080390",
+      "country": "Côte d’Ivoire",
+      "origin": "Côte d’Ivoire",
+      "seller": "Ivoire Fresh Produce Demo Ltd.",
+      "qty": "20",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative fresh banana listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "3 MT",
+      "pack": "18 kg cartons",
+      "targetMarkets": [
+        "Uganda",
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog23",
+      "name": "Fresh Oranges",
+      "hs": "080510",
+      "country": "South Africa",
+      "origin": "South Africa",
+      "seller": "Cape Citrus Export Demo Ltd.",
+      "qty": "28",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative fresh orange listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "5 MT",
+      "pack": "15 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog24",
+      "name": "Fresh Apples",
+      "hs": "080810",
+      "country": "South Africa",
+      "origin": "South Africa",
+      "seller": "Southland Apple Trade Demo Ltd.",
+      "qty": "22",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative fresh apple listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "4 MT",
+      "pack": "18 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog25",
+      "name": "Fresh Grapes",
+      "hs": "080610",
+      "country": "South Africa",
+      "origin": "South Africa",
+      "seller": "Western Cape Grape Demo Ltd.",
+      "qty": "16",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative fresh grape listing. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "2 MT",
+      "pack": "4.5 kg cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "catalog26",
+      "name": "Prepared or Preserved Fruit Products",
+      "hs": "200899",
+      "country": "South Africa",
+      "origin": "South Africa",
+      "seller": "SA Fruit Processing Demo Ltd.",
+      "qty": "9",
+      "unit": "MT",
+      "price": "Price on request",
+      "desc": "Illustrative prepared or preserved fruit product listing; exact product form requires national tariff classification. Fictional supplier and sample origin declaration; not verified.",
+      "status": "Approved for listing (simulated)",
+      "moq": "1 MT",
+      "pack": "Cans / jars / cartons",
+      "targetMarkets": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "user-1798570164486",
+      "name": "Cashew Kernel Grade WW320",
+      "hs": "080132",
+      "country": "Nigeria",
+      "origin": "Nigeria",
+      "targetMarkets": [
+        "Ghana",
+        "Kenya",
+        "South Africa"
+      ],
+      "seller": "Nigeria Premium Cashew Demo Ltd.",
+      "qty": "30",
+      "unit": "MT",
+      "price": "4500",
+      "desc": "Premium shelled cashew kernels, Grade WW320, export quality, packed in 25 kg vacuum-sealed bags. Sample listing for demonstration purposes only.",
+      "moq": "5 MT",
+      "pack": "25 kg vacuum-sealed bags",
+      "status": "Approved for listing (simulated)",
+      "unavailable": false
+    },
+    {
+      "id": "user-1798557712473",
+      "name": "Cocoa Butter",
+      "hs": "180400",
+      "country": "Nigeria",
+      "seller": "Nigeria Agro Processing Demo Ltd.",
+      "qty": "15",
+      "unit": "MT",
+      "price": "3,600",
+      "desc": "Demonstration listing for processed cocoa butter for export.",
+      "moq": "3MT",
+      "pack": "25 kg bags",
+      "status": "Approved for listing (simulated)",
+      "unavailable": false,
+      "origin": "Nigeria",
+      "targetMarkets": [
+        "Ghana",
+        "Kenya",
+        "Côte d’Ivoire",
+        "South Africa"
+      ]
+    },
+    {
+      "id": "user-1798557282594",
+      "name": "Cocoa; butter, fat and oil",
+      "hs": "180400",
+      "country": "Nigeria",
+      "seller": "Nigeria Cocoa Demo Ltd.",
+      "qty": "20",
+      "unit": "MT",
+      "price": "3,500",
+      "desc": "Demonstration listing for export-quality cocoa butter.",
+      "moq": "2 MT",
+      "pack": "25 kg bags",
+      "status": "Approved for listing (simulated)",
+      "unavailable": false,
+      "origin": "Nigeria",
+      "targetMarkets": [
+        "Ghana",
+        "Kenya",
+        "Côte d’Ivoire",
+        "South Africa"
+      ]
+    }
+  ]
+}
